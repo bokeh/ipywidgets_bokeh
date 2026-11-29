@@ -25,7 +25,7 @@ class BuildJS(Command):
             os.chdir("..")
 
 install_requires = [
-    "bokeh >=3.4",
+    "bokeh >=3.4,<4",
     "ipywidgets ==8.*",
     "ipykernel >=6,!=6.18.0",
 ]
